@@ -5,6 +5,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
 //Source: https://juejin.cn/post/7359490238416519206
 //Modified for the SI539 Final Project.
 */
+
+/*
+Adapted from Yuying Qianduan
+Source: https://juejin.cn/post/7423618547363266611
+Modified for the SI539 Final Project.
+*/
+
 var gamecases = document.querySelectorAll(".game-case");
 
 gamecases.forEach(function (gamecase) {
